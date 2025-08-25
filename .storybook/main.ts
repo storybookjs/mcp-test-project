@@ -9,7 +9,8 @@ const config: StorybookConfig = {
     "@chromatic-com/storybook",
     "@storybook/addon-docs",
     "@storybook/addon-a11y",
-    "@storybook/addon-vitest"
+    "@storybook/addon-vitest",
+    require.resolve("../../addon-mcp/dist/preset.js"),
   ],
   "framework": {
     "name": "@storybook/nextjs-vite",
